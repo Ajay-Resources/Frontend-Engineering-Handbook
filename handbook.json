@@ -1,0 +1,21 @@
+{
+  "name": "Frontend Engineering Handbook",
+  "repository": "Ajay-Resources",
+  "organization": "Ajay-Resources",
+  "category": "technology",
+  "type": "knowledge-handbook",
+  "description": "Software engineering standards and technology principles",
+  "tags": [
+    "handbook",
+    "standards",
+    "principles",
+    "technology",
+    "ajay-resources"
+  ],
+  "version": "1.0.0",
+  "created": "2026-04-08",
+  "updated": "2026-04-08",
+  "license": "MIT",
+  "author": "Ajay Prajapat",
+  "status": "active"
+}
